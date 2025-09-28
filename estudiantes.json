@@ -1,0 +1,46 @@
+[
+    {
+        "nombre": "Edy",
+        "edad": 19,
+        "calificaciones": [
+            {
+                "materia": "Automatas",
+                "nota": 95.0
+            },
+            {
+                "materia": "Redes de computadoras",
+                "nota": 100.0
+            },
+            {
+                "materia": "Principios E.",
+                "nota": 85.0
+            },
+            {
+                "materia": "Gestión de Proyectos",
+                "nota": 95.0
+            }
+        ]
+    },
+    {
+        "nombre": "Andrea",
+        "edad": 19,
+        "calificaciones": [
+            {
+                "materia": "Automatas",
+                "nota": 75.0
+            },
+            {
+                "materia": "Redes de computadoras",
+                "nota": 95.0
+            },
+            {
+                "materia": "Principios E.",
+                "nota": 85.0
+            },
+            {
+                "materia": "Gestión de Proyectos",
+                "nota": 100.0
+            }
+        ]
+    }
+]
